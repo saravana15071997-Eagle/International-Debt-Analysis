@@ -1,0 +1,32 @@
+DATASET OVERVIEW
+(62978, 39)
+
+COUNTRY COUNT
+134
+
+TOP DEBT INDICATORS
+Series Name
+Average grace period on new external debt commitments (years)              134
+Average grace period on new external debt commitments, official (years)    134
+Average grace period on new external debt commitments, private (years)     134
+Average grant element on new external debt commitments (%)                 134
+Average grant element on new external debt commitments, official (%)       134
+Average grant element on new external debt commitments, private (%)        134
+Average interest on new external debt commitments (%)                      134
+Average interest on new external debt commitments, official (%)            134
+Average interest on new external debt commitments, private (%)             134
+Average maturity on new external debt commitments (years)                  134
+Name: count, dtype: int64
+
+SUMMARY STATISTICS
+               2000          2001          2002          2003          2004  ...          2028          2029          2030          2031          2032
+count  4.949000e+04  4.943400e+04  4.926200e+04  4.900100e+04  4.919500e+04  ...  1.243200e+04  1.213800e+04  1.196700e+04  1.177100e+04  1.156600e+04
+mean   3.632014e+09  3.589615e+09  3.659750e+09  4.109777e+09  4.536444e+09  ...  4.809777e+09  4.085452e+09  5.141240e+09  3.242091e+09  2.706323e+09
+std    5.292695e+10  5.308864e+10  5.449395e+10  6.107004e+10  7.054690e+10  ...  2.622276e+10  2.201532e+10  3.087435e+10  1.687863e+10  1.380838e+10
+min   -8.487669e+10 -5.573282e+10 -7.292274e+10 -5.500037e+10 -3.736228e+10  ...  0.000000e+00  0.000000e+00  0.000000e+00  0.000000e+00  0.000000e+00
+25%    1.112442e+00  3.541816e-01  7.421391e-01  1.116054e-01  5.356484e-01  ...  1.508966e+07  1.359342e+07  1.182594e+07  1.033100e+07  8.062213e+06
+50%    9.046966e+06  8.033068e+06  7.674301e+06  8.706365e+06  9.689430e+06  ...  1.386245e+08  1.220880e+08  1.077675e+08  9.936185e+07  8.007778e+07
+75%    1.725729e+08  1.660500e+08  1.715300e+08  1.868751e+08  2.174472e+08  ...  9.780040e+08  8.999615e+08  7.999839e+08  8.112449e+08  6.457404e+08
+max    5.440000e+12  5.450000e+12  5.560000e+12  6.220000e+12  7.290000e+12  ...  7.740000e+11  6.570000e+11  7.330000e+11  4.810000e+11  3.820000e+11
+
+[8 rows x 33 columns]

@@ -1,0 +1,35 @@
+Series Name,Series Code
+"Debt service on external debt, general government sector (PPG) (TDS, current US$)",DT.TDS.DEGG.CD
+"Debt service on external debt, long-term (TDS, current US$)",DT.TDS.DLXF.CD
+"Debt service on external debt, private nonguaranteed (PNG) (TDS, current US$)",DT.TDS.DPNG.CD
+"Debt service on external debt, public and publicly guaranteed (PPG) (TDS, current US$)",DT.TDS.DPPG.CD
+"Debt service on external debt, public sector (PPG) (TDS, current US$)",DT.TDS.DEPS.CD
+"Debt service on external debt, total (TDS, current US$)",DT.TDS.DECT.CD
+"Interest payments on external debt (% of exports of goods, services and primary income)",DT.INT.DECT.EX.ZS
+Interest payments on external debt (% of GNI),DT.INT.DECT.GN.ZS
+"Interest payments on external debt, general government sector (PPG) (INT, current US$)",DT.INT.DEGG.CD
+"Interest payments on external debt, long-term (INT, current US$)",DT.INT.DLXF.CD
+"Interest payments on external debt, private nonguaranteed (PNG) (INT, current US$)",DT.INT.DPNG.CD
+"Interest payments on external debt, public and publicly guaranteed (PPG) (INT, current US$)",DT.INT.DPPG.CD
+"Interest payments on external debt, public sector (PPG) (INT, current US$)",DT.INT.DEPS.CD
+"Interest payments on external debt, short-term (INT, current US$)",DT.INT.DSTC.CD
+"Interest payments on external debt, total (INT, current US$)",DT.INT.DECT.CD
+"Interest payments on variable rate external debt, long-term (INT, current US$)",DT.INT.VTOT.CD
+"Multilateral debt service (TDS, current US$)",DT.TDS.MLAT.CD
+"Principal repayments on external debt, general government sector (PPG) (AMT, current US$)",DT.AMT.DEGG.CD
+"Principal repayments on external debt, long-term (AMT, current US$)",DT.AMT.DLXF.CD
+"Principal repayments on external debt, long-term + IMF (AMT, current US$)",DT.AMT.DLTF.CD
+"Principal repayments on external debt, private nonguaranteed (PNG) (AMT, current US$)",DT.AMT.DPNG.CD
+"Principal repayments on external debt, public and publicly guaranteed (PPG) (AMT, current US$)",DT.AMT.DPPG.CD
+"Principal repayments on external debt, public sector (PPG) (AMT, current US$)",DT.AMT.DEPS.CD
+"Total debt service (% of exports of goods, services and primary income)",DT.TDS.DECT.EX.ZS
+"Debt service on external debt, central bank (PPG) (TDS, current US$)",DT.TDS.DECB.CD                
+"Debt service on external debt, other public sector (PPG) (TDS, current US$)",DT.TDS.DOPS.CD
+"Debt service on external debt, private guaranteed by public sector (PPG) (TDS, current US$)",DT.TDS.PRPG.CD
+"Interest payments on external debt, central bank (PPG) (INT, current US$)",DT.INT.DECB.CD                
+"Interest payments on external debt, other public sector (PPG) (INT, current US$)",DT.INT.DOPS.CD
+"Interest payments on external debt, private guaranteed by public sector (PPG) (INT, current US$)",DT.INT.PRPG.CD
+"Interest payments on variable rate external debt, public and publicly guaranteed (PPG) (INT, current US$)",DT.INT.VPPG.CD
+"Principal repayments on external debt, central bank (PPG) (AMT, current US$)",DT.AMT.DECB.CD                
+"Principal repayments on external debt, other public sector (PPG) (AMT, current US$)",DT.AMT.DOPS.CD
+"Principal repayments on external debt, private guaranteed by public sector (PPG) (AMT, current US$)",DT.AMT.PRPG.CD

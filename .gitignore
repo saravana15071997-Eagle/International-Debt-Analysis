@@ -1,0 +1,29 @@
+﻿.env
+.env.*
+!.env.example
+
+.venv/
+.venv_test/
+venv/
+__pycache__/
+*.py[cod]
+
+.vscode/
+.idea/
+*.log
+
+.DS_Store
+Thumbs.db
+
+international_debt_analysis_before_refresh.sql
+
+# Backup files
+app_backup.py.py
+app_external_debt_backup.py
+data_import_backup.py
+data_import_safe_full_refresh.py
+data_import_safe_full_refresh_v2.py
+notebooks/13_mysql_python_analysis_backup.py
+
+# Duplicate archive
+reports.zip
